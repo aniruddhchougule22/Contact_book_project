@@ -1,4 +1,5 @@
 Contact Book Management System
+
 Author: Aniruddh Chougule
 
 A simple Python-based Contact Book Management System developed in a Jupyter Notebook. The project allows users to add new contacts and view saved contact details. Contact information is stored locally in a JSON-formatted text file, so the data remains available when the notebook is run again.
@@ -21,6 +22,7 @@ Technologies Used
 - Jupyter Notebook – development and execution environment
 - JSON – storing and retrieving contact records
 - OS module – checking whether the contact data file exists
+  
 Project Files
 Contact-Book-Project/
 │
@@ -28,12 +30,14 @@ Contact-Book-Project/
 ├── contact_info.txt             # Contact data file (created when a contact is saved)
 └── README.md                    # Project documentation
 The notebook uses Python's built-in json and os modules. No additional package installation is required for the current implementation.
+
 How to Run
 1. Install Python and Jupyter Notebook, or use an environment such as Anaconda.
 2. Open contact_book_project.ipynb in Jupyter Notebook.
 3. Run the notebook cells from top to bottom.
 4. Execute the menu cell to start the Contact Book application.
 5. Enter a menu option when prompted.
+
 Menu Options
 Option	Action	Current Status
 1	Create Contact	Implemented
@@ -51,6 +55,7 @@ A saved contact has this structure:
     "Mail_ID:": "rahul@example.com"
 }
 The load_contacts() function reads the saved JSON data. The save_contacts() function writes the contact list back to the file. If the file does not exist yet, load_contacts() returns an empty list.
+
 Possible Future Improvements
 - Implement update and delete contact functionality.
 - Add input validation for phone numbers and email addresses.
@@ -58,4 +63,5 @@ Possible Future Improvements
 - Add a search contact feature.
 - Prevent duplicate contacts.
 Learning Outcomes
+
 This project demonstrates the use of Python functions, lists, dictionaries, loops, conditional statements, user input, file handling, and JSON data storage in a practical application.
